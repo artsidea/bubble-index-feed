@@ -1,36 +1,36 @@
 {
-  "score": 50,
-  "bullish_pct": 21,
-  "bearish_pct": 21,
-  "sentiment_score": 0.002,
-  "mentions": 4859,
-  "trend": "falling",
+  "score": 49,
+  "bullish_pct": 12,
+  "bearish_pct": 16,
+  "sentiment_score": -0.011,
+  "mentions": 50,
+  "trend": "rising",
   "tickers": [
     {
-      "symbol": "NVDA",
-      "mentions": 720,
-      "buzz": 83
-    },
-    {
-      "symbol": "INTC",
-      "mentions": 165,
-      "buzz": 78
-    },
-    {
-      "symbol": "AAPL",
-      "mentions": 196,
-      "buzz": 77
-    },
-    {
-      "symbol": "ANT",
-      "mentions": 180,
-      "buzz": 76
+      "symbol": "SPCX",
+      "mentions": 23,
+      "buzz": 48
     },
     {
       "symbol": "GOOGL",
-      "mentions": 147,
-      "buzz": 76
+      "mentions": 3,
+      "buzz": 41
+    },
+    {
+      "symbol": "NVDA",
+      "mentions": 6,
+      "buzz": 29
+    },
+    {
+      "symbol": "DXYN",
+      "mentions": 2,
+      "buzz": 24
+    },
+    {
+      "symbol": "CRE",
+      "mentions": 1,
+      "buzz": 22
     }
   ],
-  "updatedAt": "2026-11-28T18:49:23Z"
+  "updatedAt": "2026-11-29T00:26:06Z"
 }
