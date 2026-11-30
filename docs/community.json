@@ -1,36 +1,36 @@
 {
   "score": 50,
-  "bullish_pct": 25,
-  "bearish_pct": 22,
+  "bullish_pct": 23,
+  "bearish_pct": 21,
   "sentiment_score": 0.006,
-  "mentions": 2334,
+  "mentions": 8827,
   "trend": "falling",
   "tickers": [
     {
-      "symbol": "TSLA",
-      "mentions": 198,
-      "buzz": 79
+      "symbol": "NVDA",
+      "mentions": 2178,
+      "buzz": 83
     },
     {
       "symbol": "SPCX",
-      "mentions": 178,
-      "buzz": 78
+      "mentions": 403,
+      "buzz": 82
     },
     {
-      "symbol": "NVDA",
-      "mentions": 510,
-      "buzz": 77
+      "symbol": "TSLA",
+      "mentions": 486,
+      "buzz": 81
     },
     {
-      "symbol": "AAPL",
-      "mentions": 52,
-      "buzz": 73
+      "symbol": "ANT",
+      "mentions": 492,
+      "buzz": 79
     },
     {
       "symbol": "AMZN",
-      "mentions": 71,
-      "buzz": 72
+      "mentions": 204,
+      "buzz": 78
     }
   ],
-  "updatedAt": "2026-11-30T07:54:38Z"
+  "updatedAt": "2026-11-30T21:11:53Z"
 }
