@@ -2,35 +2,35 @@
   "score": 49,
   "bullish_pct": 20,
   "bearish_pct": 25,
-  "sentiment_score": -0.021,
-  "mentions": 9060,
+  "sentiment_score": -0.028,
+  "mentions": 14965,
   "trend": "rising",
   "tickers": [
     {
       "symbol": "NVDA",
-      "mentions": 2977,
-      "buzz": 85
+      "mentions": 5197,
+      "buzz": 86
     },
     {
       "symbol": "ANT",
-      "mentions": 732,
-      "buzz": 81
+      "mentions": 1101,
+      "buzz": 83
     },
     {
       "symbol": "SPCX",
-      "mentions": 156,
-      "buzz": 78
+      "mentions": 245,
+      "buzz": 80
     },
     {
       "symbol": "AMZN",
-      "mentions": 183,
-      "buzz": 77
+      "mentions": 260,
+      "buzz": 79
     },
     {
-      "symbol": "META",
-      "mentions": 179,
-      "buzz": 75
+      "symbol": "GME",
+      "mentions": 525,
+      "buzz": 78
     }
   ],
-  "updatedAt": "2026-12-04T16:51:42Z"
+  "updatedAt": "2026-12-04T23:46:55Z"
 }
