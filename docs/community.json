@@ -1,36 +1,36 @@
 {
-  "score": 48,
-  "bullish_pct": 20,
-  "bearish_pct": 26,
-  "sentiment_score": -0.038,
-  "mentions": 2913,
-  "trend": "rising",
+  "score": 49,
+  "bullish_pct": 18,
+  "bearish_pct": 23,
+  "sentiment_score": -0.028,
+  "mentions": 6059,
+  "trend": "stable",
   "tickers": [
     {
       "symbol": "NVDA",
-      "mentions": 884,
-      "buzz": 78
+      "mentions": 1797,
+      "buzz": 83
     },
     {
       "symbol": "MSTR",
-      "mentions": 282,
-      "buzz": 75
+      "mentions": 458,
+      "buzz": 78
     },
     {
       "symbol": "ANT",
-      "mentions": 117,
-      "buzz": 70
+      "mentions": 275,
+      "buzz": 77
     },
     {
       "symbol": "AMZN",
-      "mentions": 75,
-      "buzz": 69
+      "mentions": 139,
+      "buzz": 75
     },
     {
       "symbol": "META",
-      "mentions": 73,
-      "buzz": 68
+      "mentions": 141,
+      "buzz": 74
     }
   ],
-  "updatedAt": "2026-12-05T07:26:34Z"
+  "updatedAt": "2026-12-05T17:01:43Z"
 }
