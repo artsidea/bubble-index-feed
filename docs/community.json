@@ -1,36 +1,36 @@
 {
   "score": 49,
-  "bullish_pct": 20,
-  "bearish_pct": 23,
+  "bullish_pct": 21,
+  "bearish_pct": 22,
   "sentiment_score": -0.014,
-  "mentions": 10965,
+  "mentions": 3147,
   "trend": "rising",
   "tickers": [
     {
       "symbol": "NVDA",
-      "mentions": 3843,
-      "buzz": 85
-    },
-    {
-      "symbol": "GME",
-      "mentions": 743,
+      "mentions": 960,
       "buzz": 81
     },
     {
-      "symbol": "BRK",
-      "mentions": 62,
+      "symbol": "TSLA",
+      "mentions": 129,
       "buzz": 77
     },
     {
-      "symbol": "MSFT",
-      "mentions": 205,
-      "buzz": 76
+      "symbol": "GME",
+      "mentions": 212,
+      "buzz": 72
     },
     {
-      "symbol": "AMZN",
-      "mentions": 141,
-      "buzz": 76
+      "symbol": "UBER",
+      "mentions": 47,
+      "buzz": 69
+    },
+    {
+      "symbol": "GOOGL",
+      "mentions": 79,
+      "buzz": 69
     }
   ],
-  "updatedAt": "2026-12-09T20:35:25Z"
+  "updatedAt": "2026-12-10T09:22:46Z"
 }
