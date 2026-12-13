@@ -1,36 +1,36 @@
 {
   "score": 51,
-  "bullish_pct": 25,
-  "bearish_pct": 22,
-  "sentiment_score": 0.014,
-  "mentions": 558,
-  "trend": "rising",
+  "bullish_pct": 23,
+  "bearish_pct": 19,
+  "sentiment_score": 0.015,
+  "mentions": 4062,
+  "trend": "falling",
   "tickers": [
     {
       "symbol": "NVDA",
-      "mentions": 81,
-      "buzz": 69
-    },
-    {
-      "symbol": "ORCL",
-      "mentions": 14,
-      "buzz": 55
-    },
-    {
-      "symbol": "TSLA",
-      "mentions": 11,
-      "buzz": 54
-    },
-    {
-      "symbol": "GME",
-      "mentions": 47,
-      "buzz": 54
+      "mentions": 535,
+      "buzz": 81
     },
     {
       "symbol": "ANT",
-      "mentions": 19,
-      "buzz": 53
+      "mentions": 210,
+      "buzz": 79
+    },
+    {
+      "symbol": "AMZN",
+      "mentions": 117,
+      "buzz": 77
+    },
+    {
+      "symbol": "GOOGL",
+      "mentions": 137,
+      "buzz": 76
+    },
+    {
+      "symbol": "MSFT",
+      "mentions": 67,
+      "buzz": 74
     }
   ],
-  "updatedAt": "2026-12-13T02:42:55Z"
+  "updatedAt": "2026-12-13T17:23:42Z"
 }
