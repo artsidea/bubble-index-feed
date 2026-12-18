@@ -1,36 +1,36 @@
 {
-  "score": 51,
-  "bullish_pct": 27,
-  "bearish_pct": 22,
-  "sentiment_score": 0.01,
-  "mentions": 487,
+  "score": 50,
+  "bullish_pct": 24,
+  "bearish_pct": 23,
+  "sentiment_score": 0.004,
+  "mentions": 2263,
   "trend": "rising",
   "tickers": [
     {
-      "symbol": "MU",
-      "mentions": 121,
-      "buzz": 68
+      "symbol": "ANT",
+      "mentions": 147,
+      "buzz": 76
     },
     {
       "symbol": "NVDA",
-      "mentions": 47,
-      "buzz": 63
+      "mentions": 305,
+      "buzz": 75
+    },
+    {
+      "symbol": "MU",
+      "mentions": 405,
+      "buzz": 75
     },
     {
       "symbol": "AMZN",
-      "mentions": 22,
-      "buzz": 55
+      "mentions": 99,
+      "buzz": 73
     },
     {
-      "symbol": "GME",
-      "mentions": 19,
-      "buzz": 54
-    },
-    {
-      "symbol": "ANT",
-      "mentions": 24,
-      "buzz": 53
+      "symbol": "AAPL",
+      "mentions": 27,
+      "buzz": 65
     }
   ],
-  "updatedAt": "2026-12-18T01:22:28Z"
+  "updatedAt": "2026-12-18T08:00:04Z"
 }
