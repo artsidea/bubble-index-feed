@@ -1,36 +1,36 @@
 {
-  "score": 52,
-  "bullish_pct": 28,
-  "bearish_pct": 16,
-  "sentiment_score": 0.048,
-  "mentions": 361,
-  "trend": "rising",
+  "score": 51,
+  "bullish_pct": 23,
+  "bearish_pct": 18,
+  "sentiment_score": 0.02,
+  "mentions": 1584,
+  "trend": "falling",
   "tickers": [
     {
-      "symbol": "NVDA",
-      "mentions": 28,
-      "buzz": 62
+      "symbol": "ANT",
+      "mentions": 134,
+      "buzz": 73
     },
     {
-      "symbol": "ANT",
-      "mentions": 28,
-      "buzz": 61
+      "symbol": "NVDA",
+      "mentions": 108,
+      "buzz": 72
     },
     {
       "symbol": "GOOGL",
-      "mentions": 15,
-      "buzz": 57
+      "mentions": 45,
+      "buzz": 70
     },
     {
       "symbol": "MU",
-      "mentions": 16,
-      "buzz": 55
+      "mentions": 67,
+      "buzz": 67
     },
     {
-      "symbol": "META",
-      "mentions": 6,
-      "buzz": 49
+      "symbol": "GME",
+      "mentions": 66,
+      "buzz": 66
     }
   ],
-  "updatedAt": "2026-12-20T01:47:25Z"
+  "updatedAt": "2026-12-20T07:53:52Z"
 }
