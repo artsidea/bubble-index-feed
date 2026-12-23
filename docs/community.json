@@ -1,31 +1,36 @@
 {
   "score": 50,
-  "bullish_pct": 0,
-  "bearish_pct": 0,
-  "sentiment_score": 0.006,
-  "mentions": 5,
+  "bullish_pct": 23,
+  "bearish_pct": 22,
+  "sentiment_score": 0.005,
+  "mentions": 2025,
   "trend": "rising",
   "tickers": [
     {
-      "symbol": "BRBY",
-      "mentions": 1,
-      "buzz": 24
-    },
-    {
-      "symbol": "STL",
-      "mentions": 1,
-      "buzz": 24
-    },
-    {
       "symbol": "NVDA",
-      "mentions": 2,
-      "buzz": 16
+      "mentions": 227,
+      "buzz": 73
     },
     {
-      "symbol": "SKHY",
-      "mentions": 1,
-      "buzz": 13
+      "symbol": "TSLA",
+      "mentions": 84,
+      "buzz": 69
+    },
+    {
+      "symbol": "SPCX",
+      "mentions": 449,
+      "buzz": 69
+    },
+    {
+      "symbol": "NKE",
+      "mentions": 33,
+      "buzz": 67
+    },
+    {
+      "symbol": "META",
+      "mentions": 55,
+      "buzz": 65
     }
   ],
-  "updatedAt": "2026-12-23T00:20:14Z"
+  "updatedAt": "2026-12-23T07:03:35Z"
 }
