@@ -1,36 +1,31 @@
 {
   "score": 50,
-  "bullish_pct": 22,
-  "bearish_pct": 20,
-  "sentiment_score": 0.009,
-  "mentions": 7220,
-  "trend": "falling",
+  "bullish_pct": 0,
+  "bearish_pct": 0,
+  "sentiment_score": 0.006,
+  "mentions": 5,
+  "trend": "rising",
   "tickers": [
     {
+      "symbol": "BRBY",
+      "mentions": 1,
+      "buzz": 24
+    },
+    {
+      "symbol": "STL",
+      "mentions": 1,
+      "buzz": 24
+    },
+    {
       "symbol": "NVDA",
-      "mentions": 1278,
-      "buzz": 83
+      "mentions": 2,
+      "buzz": 16
     },
     {
-      "symbol": "SPCX",
-      "mentions": 608,
-      "buzz": 79
-    },
-    {
-      "symbol": "AAPL",
-      "mentions": 183,
-      "buzz": 78
-    },
-    {
-      "symbol": "ANT",
-      "mentions": 418,
-      "buzz": 76
-    },
-    {
-      "symbol": "AMZN",
-      "mentions": 115,
-      "buzz": 76
+      "symbol": "SKHY",
+      "mentions": 1,
+      "buzz": 13
     }
   ],
-  "updatedAt": "2026-12-22T19:08:11Z"
+  "updatedAt": "2026-12-23T00:20:14Z"
 }
