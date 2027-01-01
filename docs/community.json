@@ -1,36 +1,36 @@
 {
   "score": 50,
-  "bullish_pct": 23,
+  "bullish_pct": 21,
   "bearish_pct": 23,
-  "sentiment_score": 0.0,
-  "mentions": 8483,
+  "sentiment_score": -0.008,
+  "mentions": 1357,
   "trend": "rising",
   "tickers": [
     {
-      "symbol": "NKE",
-      "mentions": 1235,
-      "buzz": 83
-    },
-    {
       "symbol": "NVDA",
-      "mentions": 581,
-      "buzz": 80
+      "mentions": 111,
+      "buzz": 73
     },
     {
-      "symbol": "ANT",
-      "mentions": 467,
-      "buzz": 77
+      "symbol": "TSLA",
+      "mentions": 41,
+      "buzz": 66
     },
     {
       "symbol": "GOOGL",
-      "mentions": 309,
-      "buzz": 77
+      "mentions": 32,
+      "buzz": 63
     },
     {
-      "symbol": "AMZN",
-      "mentions": 146,
-      "buzz": 76
+      "symbol": "KER",
+      "mentions": 153,
+      "buzz": 63
+    },
+    {
+      "symbol": "META",
+      "mentions": 23,
+      "buzz": 63
     }
   ],
-  "updatedAt": "2026-12-31T23:24:59Z"
+  "updatedAt": "2027-01-01T06:31:20Z"
 }
